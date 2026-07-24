@@ -2,7 +2,7 @@ services:
   - type: web
     name: sentinel-ai
     env: node
-    buildCommand: npm install && npm run build --prefix client
+    buildCommand: npm run build
     startCommand: npm start
     envVars:
       - key: NODE_ENV
